@@ -464,8 +464,7 @@ function bootSideColumnStacks() {
     }
 
     const planeW = Math.max(plane.offsetWidth, 1);
-    const scale = className.startsWith("lplane") ? 1.1 : 1;
-    const tileH = planeW * scale * (probe.naturalHeight / probe.naturalWidth);
+    const tileH = planeW * (probe.naturalHeight / probe.naturalWidth);
     const pageH = Math.max(
       document.documentElement.scrollHeight,
       document.body.scrollHeight,
