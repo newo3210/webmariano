@@ -156,31 +156,58 @@ const FOLDER_DATA = {
     kicker: "Folder · Arte",
     items: [
       {
-        code: "AX",
+        code: "HH",
         tone: "gold",
-        name: "Música experimental / live",
-        meta: "Sonido · performance",
-        status: "Stage",
+        name: "Producción y autoría de obras con artistas de Hip Hop argentino (2000-2010)",
+        meta: "Hip Hop · 2000–2010",
+        status: "Archivo",
         detail:
-          "Exploración sonora, live sets y calibración de espacios culturales.",
+          "Producción y autoría junto a artistas del hip hop argentino en esa década.",
       },
       {
-        code: "AV",
+        code: "PV",
         tone: "magenta",
-        name: "Arte audiovisual",
-        meta: "Imagen · código · escena",
+        name: "Performance visual con hack de dispositivos",
+        meta: "Live · hardware",
         status: "Show",
         detail:
-          "Piezas que cruzan video, código y atmósfera; planos vivos en escena.",
+          "Performance visual interviniendo y hackeando dispositivos en escena.",
       },
       {
-        code: "ED",
+        code: "AM",
         tone: "cyan",
-        name: "Edición y archivo vivo",
-        meta: "Memoria / collage",
-        status: "Archive",
+        name: "Producción y autoría en ASTROMAYA",
+        meta: "ASTROMAYA",
+        status: "Proyecto",
         detail:
-          "Curaduría de material propio: fotogramas, stems y relatos en capas.",
+          "Producción y autoría dentro del proyecto ASTROMAYA.",
+      },
+      {
+        code: "CL",
+        tone: "silver",
+        name: "Collage y edición de obras interviniendo revistas",
+        meta: "Collage · edición",
+        status: "Studio",
+        detail:
+          "Collage y edición a partir de intervenciones sobre revistas.",
+      },
+      {
+        code: "LA",
+        tone: "lime",
+        name: "Producción y autoría en Lofi-Andino con Andes Deep, Glitchrama, Geón Lieco y otros",
+        meta: "Lofi-Andino",
+        status: "Serie",
+        detail:
+          "Producción y autoría en Lofi-Andino junto a Andes Deep, Glitchrama, Geón Lieco y otros.",
+      },
+      {
+        code: "AQ",
+        tone: "green",
+        name: "Operador de sonido de Centro Cultural Antu Quillén",
+        meta: "Antu Quillén",
+        status: "Ops",
+        detail:
+          "Operación de sonido en el Centro Cultural Antu Quillén.",
       },
     ],
   },
