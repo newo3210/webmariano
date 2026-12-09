@@ -14,25 +14,52 @@ const FOLDER_DATA = {
         meta: "Municipio de Epuyén",
         status: "Activo",
         detail:
-          "Diseño de relatos públicos, vínculo con medios y cobertura de agenda territorial.",
+          "Coordinación de la comunicación institucional del municipio.",
       },
       {
-        code: "EV",
+        code: "CM",
         tone: "gold",
-        name: "Cobertura de actos y cultura local",
-        meta: "Prensa + producción",
-        status: "Campo",
+        name: "Community Manager",
+        meta: "Redes / comunidad",
+        status: "Activo",
         detail:
-          "Registro, difusión y protocolo de eventos municipales y comunitarios.",
+          "Gestión de redes, comunidad y presencia digital institucional.",
       },
       {
-        code: "NT",
-        tone: "silver",
-        name: "Narrativa territorial",
-        meta: "Epuyén / Comarca",
-        status: "Serie",
+        code: "PD",
+        tone: "lime",
+        name: "Dirección del Punto Digital Epuyén",
+        meta: "Punto Digital",
+        status: "Dirección",
         detail:
-          "Piezas editoriales que conectan gestión, paisaje y comunidad.",
+          "Dirección del espacio de inclusión digital y servicios ciudadanos.",
+      },
+      {
+        code: "RM",
+        tone: "magenta",
+        name: "Dirección de Radio Municipal Epuyén",
+        meta: "Radio municipal",
+        status: "Dirección",
+        detail:
+          "Dirección de la radio municipal y su programación pública.",
+      },
+      {
+        code: "FV",
+        tone: "silver",
+        name: "Diseño de flyers y video institucional",
+        meta: "Piezas gráficas / AV",
+        status: "Producción",
+        detail:
+          "Diseño de flyers y video para difusión institucional.",
+      },
+      {
+        code: "WI",
+        tone: "green",
+        name: "Diseño de webs institucionales",
+        meta: "Web / productos",
+        status: "Build",
+        detail:
+          "Diseño y desarrollo de sitios web institucionales.",
       },
     ],
   },
@@ -47,7 +74,7 @@ const FOLDER_DATA = {
         meta: "Smart flows / integraciones",
         status: "Build",
         detail:
-          "Diseño de flujos on-chain/off-chain, wallets, y capas de identidad.",
+          "Diseño de flujos on-chain/off-chain, wallets y capas de identidad.",
       },
       {
         code: "AG",
@@ -56,21 +83,41 @@ const FOLDER_DATA = {
         meta: "Orquestación / RAG / tools",
         status: "Live",
         detail:
-          "Agentes autónomos, automatización de procesos y consultoría de adopción.",
+          "Agentes autónomos, automatización de procesos y adopción de IA.",
       },
       {
-        code: "FE",
+        code: "CR",
         tone: "cyan",
-        name: "Interfaces full stack",
-        meta: "React / Node / APIs",
+        name: "CRM y web apps",
+        meta: "Productos / datos",
         status: "Ship",
         detail:
-          "Frontends reactivos conectados a backends, datos y servicios IA.",
+          "CRM y aplicaciones web para operación, seguimiento y gestión.",
+      },
+      {
+        code: "CB",
+        tone: "gold",
+        name: "Aplicaciones de atención por chatbots",
+        meta: "Atención / canales",
+        status: "Live",
+        detail:
+          "Chatbots y flujos de atención conversacional para instituciones y equipos.",
+      },
+      {
+        code: "PC",
+        tone: "silver",
+        name: "Protocolos de comunicación y modernización institucionales",
+        meta: "Institucional / proceso",
+        status: "Core",
+        detail:
+          "Protocolos de comunicación y modernización de procesos institucionales.",
       },
     ],
   },
   bosque: {
-    title: "Bosquegracias — Dirección e infraestructura",
+    title:
+      "Proyecto turístico y cultural de intersección entre arte y tecnología a través de residencias artísticas. El cruce cultural invitó a expertos en audiovisuales y programación a experimentar nuevas propuestas tecnológicas y económicas. Los anfitriones locales servían de inspiración técnica en los patrones de crecimiento del bosque, el diseño permacultural, los tintes naturales y las técnicas de creación sin impacto.",
+    titleProse: true,
     kicker: "Folder · Bosquegracias",
     items: [
       {
@@ -103,35 +150,64 @@ const FOLDER_DATA = {
     ],
   },
   arte: {
-    title: "Arte y Música Experimental",
+    title:
+      "Procesos artísticos propios que marcan una fuerte diferencia en el trabajo diario",
+    titleProse: true,
     kicker: "Folder · Arte",
     items: [
       {
-        code: "AX",
+        code: "HH",
         tone: "gold",
-        name: "Música experimental / live",
-        meta: "Sonido · performance",
-        status: "Stage",
+        name: "Producción y autoría de obras con artistas de Hip Hop argentino (2000-2010)",
+        meta: "Hip Hop · 2000–2010",
+        status: "Archivo",
         detail:
-          "Exploración sonora, live sets y calibración de espacios culturales.",
+          "Producción y autoría junto a artistas del hip hop argentino en esa década.",
       },
       {
-        code: "AV",
+        code: "PV",
         tone: "magenta",
-        name: "Arte audiovisual",
-        meta: "Imagen · código · escena",
+        name: "Performance visual con hack de dispositivos",
+        meta: "Live · hardware",
         status: "Show",
         detail:
-          "Piezas que cruzan video, código y atmósfera; planos vivos en escena.",
+          "Performance visual interviniendo y hackeando dispositivos en escena.",
       },
       {
-        code: "ED",
+        code: "AM",
         tone: "cyan",
-        name: "Edición y archivo vivo",
-        meta: "Memoria / collage",
-        status: "Archive",
+        name: "Producción y autoría en ASTROMAYA",
+        meta: "ASTROMAYA",
+        status: "Proyecto",
         detail:
-          "Curaduría de material propio: fotogramas, stems y relatos en capas.",
+          "Producción y autoría dentro del proyecto ASTROMAYA.",
+      },
+      {
+        code: "CL",
+        tone: "silver",
+        name: "Collage y edición de obras interviniendo revistas",
+        meta: "Collage · edición",
+        status: "Studio",
+        detail:
+          "Collage y edición a partir de intervenciones sobre revistas.",
+      },
+      {
+        code: "LA",
+        tone: "lime",
+        name: "Producción y autoría en Lofi-Andino con Andes Deep, Glitchrama, Geón Lieco y otros",
+        meta: "Lofi-Andino",
+        status: "Serie",
+        detail:
+          "Producción y autoría en Lofi-Andino junto a Andes Deep, Glitchrama, Geón Lieco y otros.",
+      },
+      {
+        code: "AQ",
+        tone: "green",
+        name: "Operador de sonido de Centro Cultural Antu Quillén",
+        meta: "Antu Quillén",
+        status: "Ops",
+        detail:
+          "Operación de sonido en el Centro Cultural Antu Quillén.",
       },
     ],
   },
@@ -388,8 +464,7 @@ function bootSideColumnStacks() {
     }
 
     const planeW = Math.max(plane.offsetWidth, 1);
-    const scale = className.startsWith("lplane") ? 1.1 : 1;
-    const tileH = planeW * scale * (probe.naturalHeight / probe.naturalWidth);
+    const tileH = planeW * (probe.naturalHeight / probe.naturalWidth);
     const pageH = Math.max(
       document.documentElement.scrollHeight,
       document.body.scrollHeight,
@@ -643,6 +718,7 @@ function bootFolderRail() {
     folder.setAttribute("aria-pressed", "true");
     kicker.textContent = data.kicker;
     title.textContent = data.title;
+    title.classList.toggle("folder-detail__title--prose", Boolean(data.titleProse));
     list.innerHTML = renderFolderItems(data.items);
     detail.hidden = false;
 
