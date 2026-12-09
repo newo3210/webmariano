@@ -150,7 +150,9 @@ const FOLDER_DATA = {
     ],
   },
   arte: {
-    title: "Arte y Música Experimental",
+    title:
+      "Procesos artísticos propios que marcan una fuerte diferencia en el trabajo diario",
+    titleProse: true,
     kicker: "Folder · Arte",
     items: [
       {
