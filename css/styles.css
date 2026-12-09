@@ -926,6 +926,17 @@ a {
   color: var(--muted);
 }
 
+/* Folder prose title - long project blurb instead of short label */
+.folder-detail__title--prose {
+  max-width: 42rem;
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  text-transform: none;
+  color: var(--muted);
+}
+
 /* Folder items - slim table rows (not formation pill ledger) */
 .folder-detail .token-list {
   gap: 0;

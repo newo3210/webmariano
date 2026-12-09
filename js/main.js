@@ -115,7 +115,9 @@ const FOLDER_DATA = {
     ],
   },
   bosque: {
-    title: "Bosquegracias — Dirección e infraestructura",
+    title:
+      "Proyecto turístico y cultural de intersección entre arte y tecnología a través de residencias artísticas. El cruce cultural invitó a expertos en audiovisuales y programación a experimentar nuevas propuestas tecnológicas y económicas. Los anfitriones locales servían de inspiración técnica en los patrones de crecimiento del bosque, el diseño permacultural, los tintes naturales y las técnicas de creación sin impacto.",
+    titleProse: true,
     kicker: "Folder · Bosquegracias",
     items: [
       {
@@ -688,6 +690,7 @@ function bootFolderRail() {
     folder.setAttribute("aria-pressed", "true");
     kicker.textContent = data.kicker;
     title.textContent = data.title;
+    title.classList.toggle("folder-detail__title--prose", Boolean(data.titleProse));
     list.innerHTML = renderFolderItems(data.items);
     detail.hidden = false;
 
