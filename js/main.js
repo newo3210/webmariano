@@ -74,7 +74,7 @@ const FOLDER_DATA = {
         meta: "Smart flows / integraciones",
         status: "Build",
         detail:
-          "Diseño de flujos on-chain/off-chain, wallets, y capas de identidad.",
+          "Diseño de flujos on-chain/off-chain, wallets y capas de identidad.",
       },
       {
         code: "AG",
@@ -83,16 +83,34 @@ const FOLDER_DATA = {
         meta: "Orquestación / RAG / tools",
         status: "Live",
         detail:
-          "Agentes autónomos, automatización de procesos y consultoría de adopción.",
+          "Agentes autónomos, automatización de procesos y adopción de IA.",
       },
       {
-        code: "FE",
+        code: "CR",
         tone: "cyan",
-        name: "Interfaces full stack",
-        meta: "React / Node / APIs",
+        name: "CRM y web apps",
+        meta: "Productos / datos",
         status: "Ship",
         detail:
-          "Frontends reactivos conectados a backends, datos y servicios IA.",
+          "CRM y aplicaciones web para operación, seguimiento y gestión.",
+      },
+      {
+        code: "CB",
+        tone: "gold",
+        name: "Aplicaciones de atención por chatbots",
+        meta: "Atención / canales",
+        status: "Live",
+        detail:
+          "Chatbots y flujos de atención conversacional para instituciones y equipos.",
+      },
+      {
+        code: "PC",
+        tone: "silver",
+        name: "Protocolos de comunicación y modernización institucionales",
+        meta: "Institucional / proceso",
+        status: "Core",
+        detail:
+          "Protocolos de comunicación y modernización de procesos institucionales.",
       },
     ],
   },
