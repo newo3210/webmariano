@@ -18,16 +18,20 @@
   --font-display: "Syne", system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;
 
-  --center: min(1240px, 96vw);
-  /* Right stays slim; left slightly oversized so tips break into the center */
-  --rplane-w: clamp(189px, 27.3vw, 400px);
-  --lplane-w: clamp(207px, 28.8vw, 432px);
+  /* Slim side flora in gutters; center column keeps clear of them */
+  --rplane-w: clamp(88px, 10vw, 160px);
+  --lplane-w: clamp(96px, 11vw, 176px);
+  --center: min(
+    980px,
+    calc(100vw - var(--lplane-w) - var(--rplane-w) - 3vw)
+  );
 
   --z-ghost: 1;
   --z-video: 2;
   --z-copy: 4;
   --z-title: 5;
   --z-invade: 6;
+  /* Flora above page so side lag parallax stays visible in the gutters */
   --z-page: 1;
   --z-lplane: 100;
   --z-rplane: 80;
@@ -71,7 +75,7 @@ a {
 .lplane {
   position: absolute;
   top: 0;
-  left: -2vw;
+  left: -6vw;
   z-index: var(--z-lplane);
   width: var(--lplane-w);
   height: auto;
@@ -81,28 +85,31 @@ a {
   background: transparent;
   will-change: transform;
   overflow: visible;
+  /* Soften inward tips — keep lag visible at the rim without covering copy */
+  -webkit-mask-image: linear-gradient(90deg, #000 40%, transparent 88%);
+  mask-image: linear-gradient(90deg, #000 40%, transparent 88%);
 }
 
 .lplane__img {
   display: block;
-  width: 110%;
+  width: 100%;
   height: auto;
   max-width: none;
   background: transparent;
   user-select: none;
-  filter: drop-shadow(18px 8px 24px #00000099);
-  transform: translateX(2%);
+  filter: drop-shadow(10px 5px 16px #00000077);
+  transform: translateX(-10%);
 }
 
 .lplane__img--mirror {
-  transform: translateX(2%) scaleX(-1);
+  transform: translateX(-10%) scaleX(-1);
 }
 
 /* ========== Right column - above center; lag driven only by JS ========== */
 .rplane {
   position: absolute;
   top: 0;
-  right: 0;
+  right: -5vw;
   z-index: var(--z-rplane);
   width: var(--rplane-w);
   height: auto;
@@ -111,6 +118,8 @@ a {
   pointer-events: none;
   background: transparent;
   will-change: transform;
+  -webkit-mask-image: linear-gradient(270deg, #000 40%, transparent 88%);
+  mask-image: linear-gradient(270deg, #000 40%, transparent 88%);
 }
 
 .rplane__img {
@@ -120,11 +129,12 @@ a {
   max-width: none;
   background: transparent;
   user-select: none;
-  filter: drop-shadow(-18px 8px 24px #00000099);
+  filter: drop-shadow(-10px 5px 16px #00000077);
+  transform: translateX(8%);
 }
 
 .rplane__img--mirror {
-  transform: scaleX(-1);
+  transform: translateX(8%) scaleX(-1);
 }
 
 /* Column tile stack - original then mirrored opposite, repeating */
@@ -926,6 +936,17 @@ a {
   color: var(--muted);
 }
 
+/* Folder prose title - long project blurb instead of short label */
+.folder-detail__title--prose {
+  max-width: 42rem;
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  text-transform: none;
+  color: var(--muted);
+}
+
 /* Folder items - slim table rows (not formation pill ledger) */
 .folder-detail .token-list {
   gap: 0;
@@ -982,11 +1003,11 @@ a {
   font-size: 0.72rem;
   font-weight: 500;
   letter-spacing: 0.02em;
-  line-height: 1.3;
+  line-height: 1.35;
   color: var(--fg);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: unset;
 }
 
 .folder-detail .token-meta {
